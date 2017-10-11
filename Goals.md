@@ -16,5 +16,5 @@ Reimplement most code to support (isometric?) 3D.
 * Below  functional quality level
 * Most of the core code structure implimented
 ### Current Goals ###
-* Fix UI to fit 480p resolution
 * Implement core unit frame tab display
+* Fix GridRPG.Space to be a component instead of a wrapper. This is to allow clicked space to send an event to update the UI.

@@ -10,12 +10,8 @@ Multiple Campaigns, improved gameplay balance, increased resolution support.
 ### 1.X (Expansion?) ###
 Extra maps, campaigns, and unit classes.
 ### 2.0 (Rebuild?) ###
-Reimplement most code to support (isometric?) 3D.
+Re-implement most code to increase simplicity and efficiency. Support (isometric?) 3D.
 
 # Current Status #
 * Below  functional quality level
 * Most of the core code structure implimented
-### Current Goals ###
-* Implement core unit frame tab display.
-* Replace GameScript with Game
-* Add tryMove(Vector2) to Unit
